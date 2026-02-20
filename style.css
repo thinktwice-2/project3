@@ -1,0 +1,85 @@
+@import url(https://fonts.google.com/specimen/Montserrat);
+
+@import url(https://fonts.google.com/specimen/Fraunces);
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: hsl(30, 38%, 92%);
+    height: 100vh;
+}
+
+.design-img{
+    background: url(images/image-product-desktop.jpg);
+    height: 350px;
+    width: 200px;
+    background-position: center;
+    background-size: cover;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.design-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: hsl(0, 0%, 100%);
+    border-radius: 5px;
+}
+
+.design-description{
+    margin: 0 20px;
+    max-width: 180px;
+    height: 300px;
+    margin-bottom: 3rem;
+}
+
+.text-area{
+    margin-top: 8px;
+    font-family: "Montserrat";
+    line-height: 20px;
+}
+
+.heading{
+    margin-top: 10px;
+}
+
+.price{
+    color: hsl(158, 36%, 37%);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.cart-btn{
+    margin: 10px 10px;
+    height: 30px;
+    width: 9rem;
+    color: #fff;
+    background: hsl(158, 36%, 37%);
+    border: none;
+    border-radius: 5px;
+}
+
+p{
+    margin-top: 15px;
+    font-family: "Fraunces";
+}
+
+.fa-solid {
+    margin: 0 10px;
+}
+
+span{
+    color: #000;
+    margin-left: 30px;
+    text-decoration: line-through;
+    font-size: 12px;
+}
